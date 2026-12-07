@@ -3256,6 +3256,66 @@ X-OCCURRENCE-ID:
 X-REGISTRANT-ID:
 END:VEVENT
 BEGIN:VEVENT
+UID:98278890094
+DTSTART;TZID=Europe/London:20270106T150000
+DTEND;TZID=Europe/London:20270106T154500
+CREATED:20261207T123442Z
+DESCRIPTION:Distinguished Engineer Community Meeting\n\nThe Outreach Workin
+ g Group partners with charities and social impact organisations that would
+  not normally have access to independent\, high-level technical guidance. 
+ Distinguished Engineers from different firms collaborate through the DE SI
+ G to solve real-world problems and support communities.\nThis is a bi-mont
+ hly meeting to discuss existing outreach projects and new pipeline of enga
+ gements \n\nJoin Meeting: https://app.lfx.dev/meetings/98278890094?passwor
+ d=918c99e0-e992-4f90-a63d-d11d58a5ade7\n\nNo longer want to attend? Remove
+  yourself from this meeting: https://app.lfx.dev/meetings/98278890094?acti
+ on=leave\n\nMeeting ID: 98278890094\nPasscode: 526500\nIf you cannot log i
+ n via LFX Self Service\, you can use this direct Zoom join link: https://z
+ oom.us/j/98278890094?pwd=8R3eEtra9ZTejJuFLPWa6Qf2T41CLB.1\n\nTo dial in\, 
+ find your local number: https://zoom.us/zoomconference\nAfter dialing\, en
+ ter Meeting ID: 98278890094#\nThen enter Passcode: 526500#\n
+DTSTAMP:20261207T123442Z
+LAST-MODIFIED:20261207T123442Z
+LOCATION:https://app.lfx.dev/meetings/98278890094?password=918c99e0-e992-4f
+ 90-a63d-d11d58a5ade7
+ORGANIZER;CN=Distinguished Engineer Community:MAILTO:meetings@lfx.dev
+RRULE:FREQ=WEEKLY;INTERVAL=2;WKST=SU;BYDAY=WE
+SEQUENCE:0
+SUMMARY:DE SIG - Outreach Working Group Meetings
+TZID:Europe/London
+TZNAME:Europe/London
+URL;VALUE=TEXT:https://app.lfx.dev/meetings/98278890094?password=918c99e0-e
+ 992-4f90-a63d-d11d58a5ade7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meeting reminder
+TRIGGER:-PT10M
+END:VALARM
+X-ALT-DESC;FMTTYPE=text/html;VALUE=TEXT:<html><body>Distinguished Engineer 
+ Community Meeting<br>\n<br>\nThe Outreach Working Group partners with char
+ ities and social impact organisations that would not normally have access 
+ to independent\, high-level technical guidance. Distinguished Engineers fr
+ om different firms collaborate through the DE SIG to solve real-world prob
+ lems and support communities.<br>\nThis is a bi-monthly meeting to discuss
+  existing outreach projects and new pipeline of engagements <br>\n<br>\nJo
+ in Meeting: <a href="https://app.lfx.dev/meetings/98278890094?password=918
+ c99e0-e992-4f90-a63d-d11d58a5ade7">https://app.lfx.dev/meetings/9827889009
+ 4?password=918c99e0-e992-4f90-a63d-d11d58a5ade7</a><br>\n<br>\nNo longer w
+ ant to attend? Remove yourself from this meeting: <a href="https://app.lfx
+ .dev/meetings/98278890094?action=leave">https://app.lfx.dev/meetings/98278
+ 890094?action=leave</a><br>\n<br>\nMeeting ID: 98278890094<br>\nPasscode: 
+ 526500<br>\nIf you cannot log in via LFX Self Service\, you can use this d
+ irect Zoom join link: <a href="https://zoom.us/j/98278890094?pwd=8R3eEtra9
+ ZTejJuFLPWa6Qf2T41CLB.1">https://zoom.us/j/98278890094?pwd=8R3eEtra9ZTejJu
+ FLPWa6Qf2T41CLB.1</a><br>\n<br>\nTo dial in\, find your local number: <a h
+ ref="https://zoom.us/zoomconference">https://zoom.us/zoomconference</a><br
+ >\nAfter dialing\, enter Meeting ID: 98278890094#<br>\nThen enter Passcode
+ : 526500#<br>\n</body></html>
+X-MEETING-ID:98278890094
+X-OCCURRENCE-ID:
+X-REGISTRANT-ID:
+END:VEVENT
+BEGIN:VEVENT
 UID:94001587941:2026-10-12T14:00:00Z
 DTSTART;TZID=Europe/London:20261012T150000
 DTEND;TZID=Europe/London:20261012T180000
