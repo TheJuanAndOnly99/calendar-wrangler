@@ -4111,6 +4111,57 @@ X-OCCURRENCE-ID:
 X-REGISTRANT-ID:
 END:VEVENT
 BEGIN:VEVENT
+UID:94324343329:2026-09-30T15:00:00Z
+DTSTART;TZID=America/New_York:20260930T110000
+DTEND;TZID=America/New_York:20260930T113000
+CREATED:20261209T175158Z
+DESCRIPTION:Fluxnova Meeting\n\nFluxnova - AI Working Group Meeting\n\nJoin
+  Meeting: https://app.lfx.dev/meetings/94324343329?password=4fd47917-b89f-
+ 4c7c-8925-a8a4e5b54ab1\n\nNo longer want to attend? Remove yourself from t
+ his meeting: https://app.lfx.dev/meetings/94324343329?action=leave\n\nMeet
+ ing ID: 94324343329\nPasscode: 874153\nIf you cannot log in via LFX Self S
+ ervice\, you can use this direct Zoom join link: https://zoom.us/j/9432434
+ 3329?pwd=T2G3HyGjfbJV1L9h1maexfzzB8OLZg.1\n\nTo dial in\, find your local 
+ number: https://zoom.us/zoomconference\nAfter dialing\, enter Meeting ID: 
+ 94324343329#\nThen enter Passcode: 874153#\n
+DTSTAMP:20261209T175158Z
+EXDATE;TZID=America/New_York:20261223T110000
+LAST-MODIFIED:20261209T175158Z
+LOCATION:https://app.lfx.dev/meetings/94324343329?password=4fd47917-b89f-4c
+ 7c-8925-a8a4e5b54ab1
+ORGANIZER;CN=Fluxnova:MAILTO:meetings@lfx.dev
+RRULE:FREQ=WEEKLY;INTERVAL=2;WKST=SU;BYDAY=WE
+SEQUENCE:6
+SUMMARY:Fluxnova - AI Working Group Meeting
+TZID:America/New_York
+TZNAME:America/New_York
+URL;VALUE=TEXT:https://app.lfx.dev/meetings/94324343329?password=4fd47917-b
+ 89f-4c7c-8925-a8a4e5b54ab1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Meeting reminder
+TRIGGER:-PT10M
+END:VALARM
+X-ALT-DESC;FMTTYPE=text/html;VALUE=TEXT:<html><body>Fluxnova Meeting<br>\n<
+ br>\nFluxnova - AI Working Group Meeting<br>\n<br>\nJoin Meeting: <a href=
+ "https://app.lfx.dev/meetings/94324343329?password=4fd47917-b89f-4c7c-8925
+ -a8a4e5b54ab1">https://app.lfx.dev/meetings/94324343329?password=4fd47917-
+ b89f-4c7c-8925-a8a4e5b54ab1</a><br>\n<br>\nNo longer want to attend? Remov
+ e yourself from this meeting: <a href="https://app.lfx.dev/meetings/943243
+ 43329?action=leave">https://app.lfx.dev/meetings/94324343329?action=leave<
+ /a><br>\n<br>\nMeeting ID: 94324343329<br>\nPasscode: 874153<br>\nIf you c
+ annot log in via LFX Self Service\, you can use this direct Zoom join link
+ : <a href="https://zoom.us/j/94324343329?pwd=T2G3HyGjfbJV1L9h1maexfzzB8OLZ
+ g.1">https://zoom.us/j/94324343329?pwd=T2G3HyGjfbJV1L9h1maexfzzB8OLZg.1</a
+ ><br>\n<br>\nTo dial in\, find your local number: <a href="https://zoom.us
+ /zoomconference">https://zoom.us/zoomconference</a><br>\nAfter dialing\, e
+ nter Meeting ID: 94324343329#<br>\nThen enter Passcode: 874153#<br>\n</bod
+ y></html>
+X-MEETING-ID:94324343329
+X-OCCURRENCE-ID:
+X-REGISTRANT-ID:
+END:VEVENT
+BEGIN:VEVENT
 UID:98975602417
 DTSTART;TZID=America/New_York:20251118T100000
 DTEND;TZID=America/New_York:20251118T110000
