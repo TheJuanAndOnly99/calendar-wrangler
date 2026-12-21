@@ -2258,61 +2258,54 @@ BEGIN:VEVENT
 UID:95612628024:2025-12-23T16:00:00Z
 DTSTART;TZID=America/New_York:20251223T110000
 DTEND;TZID=America/New_York:20251223T120000
-CREATED:20261124T134540Z
-DESCRIPTION:\nYou have been invited to a recurring meeting for DevOps Autom
- ation\n\nMonthly Architecture as Code Working Group - DevOps Automation me
- eting.\n\nWays to join meeting:\n\n1. Join from PC\, Mac\, iPad\, or Andro
- id\n\nhttps://zoom-lfx.platform.linuxfoundation.org/meeting/95612628024?pa
- ssword=bd0f263c-4fad-490f-8b36-56ff98932456\n\n2. Join via audio\n\nOne ta
- p mobile:\nUS (iOS): +12532158782\,\,95612628024#\,\,\,\,*661526# or +1346
- 2487799\,\,95612628024#\,\,\,\,*661526#\nUS (Android): +12532158782\;95612
- 628024#\;661526# or +13462487799\;95612628024#\;661526#\n\nOr dial:\nUS: +
- 1 253 215 8782 or +1 346 248 7799 or +1 669 900 6833 or +1 301 715 8592 or
-  +1 312 626 6799 or +1 646 374 8656 or 877 369 0926 (Toll Free) or 855 880
-  1246 (Toll Free)\nCanada: +1 647 374 4685 or +1 647 558 0588 or +1 778 90
- 7 2071 or +1 204 272 7920 or +1 438 809 7799 or +1 587 328 1099 or 855 703
-  8985 (Toll Free)\n\nMeeting ID: 95612628024\n\nMeeting Passcode: 661526\n
- \n\nInternational numbers: https://zoom.us/u/alwnPIaVT\n
-DTSTAMP:20261124T134540Z
+CREATED:20261221T122108Z
+DESCRIPTION:DevOps Automation Meeting\n\nMonthly Architecture as Code Worki
+ ng Group - DevOps Automation meeting.\n\nJoin Meeting: https://app.lfx.dev
+ /meetings/95612628024?password=bd0f263c-4fad-490f-8b36-56ff98932456\n\nNo 
+ longer want to attend? Remove yourself from this meeting: https://app.lfx.
+ dev/meetings/95612628024?action=leave\n\nMeeting ID: 95612628024\nPasscode
+ : 661526\nIf you cannot log in via LFX Self Service\, you can use this dir
+ ect Zoom join link: https://zoom.us/j/95612628024?pwd=btB8SR5k9go1iIWLfqdn
+ 52QGcceKYa.1\n\nTo dial in\, find your local number: https://zoom.us/zoomc
+ onference\nAfter dialing\, enter Meeting ID: 95612628024#\nThen enter Pass
+ code: 661526#\n
+DTSTAMP:20261221T122108Z
 EXDATE;TZID=America/New_York:20251223T110000
 EXDATE;TZID=America/New_York:20260623T110000
 EXDATE;TZID=America/New_York:20260922T110000
 EXDATE;TZID=America/New_York:20261124T110000
-LAST-MODIFIED:20261124T134540Z
-LOCATION:https://zoom-lfx.platform.linuxfoundation.org/meeting/95612628024?
- password=bd0f263c-4fad-490f-8b36-56ff98932456
+EXDATE;TZID=America/New_York:20261222T110000
+LAST-MODIFIED:20261221T122108Z
+LOCATION:https://app.lfx.dev/meetings/95612628024?password=bd0f263c-4fad-49
+ 0f-8b36-56ff98932456
 ORGANIZER;CN=DevOps Automation:MAILTO:meetings@lfx.dev
 RRULE:FREQ=MONTHLY;INTERVAL=1;WKST=SU;BYDAY=+4TU
-SEQUENCE:2
+SEQUENCE:3
 SUMMARY:Architecture as Code Working Group - DevOps Automation
 TZID:America/New_York
 TZNAME:America/New_York
-URL;VALUE=TEXT:https://zoom-lfx.platform.linuxfoundation.org/meeting/956126
- 28024?password=bd0f263c-4fad-490f-8b36-56ff98932456
+URL;VALUE=TEXT:https://app.lfx.dev/meetings/95612628024?password=bd0f263c-4
+ fad-490f-8b36-56ff98932456
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Meeting reminder
 TRIGGER:-PT10M
 END:VALARM
-X-ALT-DESC;FMTTYPE=text/html;VALUE=TEXT:<html><body><br>\nYou have been inv
- ited to a recurring meeting for DevOps Automation<br>\n<br>\nMonthly Archi
- tecture as Code Working Group - DevOps Automation meeting.<br>\n<br>\nWays
-  to join meeting:<br>\n<br>\n1. Join from PC\, Mac\, iPad\, or Android<br>
- \n<br>\n<a href="https://zoom-lfx.platform.linuxfoundation.org/meeting/956
- 12628024?password=bd0f263c-4fad-490f-8b36-56ff98932456">https://zoom-lfx.p
- latform.linuxfoundation.org/meeting/95612628024?password=bd0f263c-4fad-490
- f-8b36-56ff98932456</a><br>\n<br>\n2. Join via audio<br>\n<br>\nOne tap mo
- bile:<br>\nUS (iOS): +12532158782\,\,95612628024#\,\,\,\,*661526# or +1346
- 2487799\,\,95612628024#\,\,\,\,*661526#<br>\nUS (Android): +12532158782\;9
- 5612628024#\;661526# or +13462487799\;95612628024#\;661526#<br>\n<br>\nOr 
- dial:<br>\nUS: +1 253 215 8782 or +1 346 248 7799 or +1 669 900 6833 or +1
-  301 715 8592 or +1 312 626 6799 or +1 646 374 8656 or 877 369 0926 (Toll 
- Free) or 855 880 1246 (Toll Free)<br>\nCanada: +1 647 374 4685 or +1 647 5
- 58 0588 or +1 778 907 2071 or +1 204 272 7920 or +1 438 809 7799 or +1 587
-  328 1099 or 855 703 8985 (Toll Free)<br>\n<br>\nMeeting ID: 95612628024<b
- r>\n<br>\nMeeting Passcode: 661526<br>\n<br>\n<br>\nInternational numbers:
-  <a href="https://zoom.us/u/alwnPIaVT">https://zoom.us/u/alwnPIaVT</a><br>
- \n</body></html>
+X-ALT-DESC;FMTTYPE=text/html;VALUE=TEXT:<html><body>DevOps Automation Meeti
+ ng<br>\n<br>\nMonthly Architecture as Code Working Group - DevOps Automati
+ on meeting.<br>\n<br>\nJoin Meeting: <a href="https://app.lfx.dev/meetings
+ /95612628024?password=bd0f263c-4fad-490f-8b36-56ff98932456">https://app.lf
+ x.dev/meetings/95612628024?password=bd0f263c-4fad-490f-8b36-56ff98932456</
+ a><br>\n<br>\nNo longer want to attend? Remove yourself from this meeting:
+  <a href="https://app.lfx.dev/meetings/95612628024?action=leave">https://a
+ pp.lfx.dev/meetings/95612628024?action=leave</a><br>\n<br>\nMeeting ID: 95
+ 612628024<br>\nPasscode: 661526<br>\nIf you cannot log in via LFX Self Ser
+ vice\, you can use this direct Zoom join link: <a href="https://zoom.us/j/
+ 95612628024?pwd=btB8SR5k9go1iIWLfqdn52QGcceKYa.1">https://zoom.us/j/956126
+ 28024?pwd=btB8SR5k9go1iIWLfqdn52QGcceKYa.1</a><br>\n<br>\nTo dial in\, fin
+ d your local number: <a href="https://zoom.us/zoomconference">https://zoom
+ .us/zoomconference</a><br>\nAfter dialing\, enter Meeting ID: 95612628024#
+ <br>\nThen enter Passcode: 661526#<br>\n</body></html>
 X-MEETING-ID:95612628024
 X-OCCURRENCE-ID:
 X-REGISTRANT-ID:
